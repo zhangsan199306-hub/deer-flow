@@ -1,0 +1,7 @@
+{
+  "dependencies": ["./backend", "."],
+  "graphs": {
+    "lead_agent": "./backend/packages/harness/deerflow/agents/lead_agent/agent.py:lead_agent"
+  },
+  "env": ".env"
+}

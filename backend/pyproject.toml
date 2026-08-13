@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deerflow-backend"
+version = "0.3.0"
+description = "DeerFlow Phase C — MCP + light auth + frontend APIs"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "langgraph>=0.2.60",
+    "langchain>=0.3.14",
+    "langchain-openai>=0.3.0",
+    "langchain-core>=0.3.29",
+    "pydantic>=2.10.0",
+    "pyyaml>=6.0.2",
+    "python-dotenv>=1.0.1",
+    "httpx>=0.28.0",
+    "sse-starlette>=2.2.0",
+    "mcp>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["ruff>=0.8.0"]
+
+[tool.setuptools]
+packages = [
+    "app",
+    "app.gateway",
+    "app.gateway.routes",
+    "deerflow",
+    "deerflow.config",
+    "deerflow.agents",
+    "deerflow.agents.lead_agent",
+    "deerflow.agents.middlewares",
+    "deerflow.agents.memory",
+    "deerflow.sandbox",
+    "deerflow.models",
+    "deerflow.persistence",
+    "deerflow.skills",
+    "deerflow.subagents",
+    "deerflow.community",
+    "deerflow.mcp",
+    "app.gateway.auth",
+]
+
+[tool.setuptools.package-dir]
+"app" = "app"
+"deerflow" = "packages/harness/deerflow"

@@ -1,0 +1,72 @@
+app:
+  title: DeerFlow
+  port: 8001
+  default_user_id: local
+
+models:
+  - name: gpt-4o
+    display_name: GPT-4o
+    use: langchain_openai:ChatOpenAI
+    model: gpt-4o
+    api_key: $OPENAI_API_KEY
+    # base_url: https://api.openai.com/v1  # optional; openai-compatible endpoints supported
+    supports_thinking: true
+    supports_vision: true
+    temperature: 0.7
+
+  - name: gpt-4o-mini
+    display_name: GPT-4o Mini
+    use: langchain_openai:ChatOpenAI
+    model: gpt-4o-mini
+    api_key: $OPENAI_API_KEY
+    supports_thinking: false
+    supports_vision: true
+    temperature: 0.7
+
+sandbox:
+  use: deerflow.sandbox.local:LocalSandboxProvider
+  timeout_seconds: 120
+  read_before_write:
+    enabled: true
+
+subagents:
+  max_concurrent_subagents: 3
+  max_total_per_run: 6
+
+skills:
+  enabled: true
+  paths:
+    - skills/public
+    - skills/custom
+
+memory:
+  enabled: true
+  max_facts: 200
+  injection_token_budget: 2000
+  extract_after_turns: true
+
+tool_budgets:
+  max_tool_result_chars: 32000
+  max_bash_output_chars: 20000
+
+summarization:
+  enabled: true
+  trigger_token_count: 32000
+
+token_budget:
+  enabled: true
+  max_tokens_per_run: 200000
+
+loop_detection:
+  enabled: true
+
+clarifications:
+  enabled: true
+
+tool_search:
+  enabled: true
+  auto_promote_top_k: 3
+
+logging:
+  enhance:
+    enabled: false

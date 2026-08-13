@@ -1,0 +1,157 @@
+
+=== STARTUP DEBUG 2026-08-09T00:26:02.6307259+08:00 ===
+PATH=d:\cursor\resources\app\node_modules\@vscode\ripgrep\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;E:\python3.12.7;E:\python3.12.7\Scripts;E:\node;C:\Users\Administrator\.local\bin;C:\Users\Administrator\AppData\Local\hermes\hermes-agent\venv\Scripts;C:\Users\Administrator\AppData\Local\hermes\node;C:\Users\Administrator\AppData\Local\hermes\bin;C:\Users\Administrator\AppData\Local\Microsoft\WindowsApps;D:\cursor\resources\app\bin;E:\VS-Code\bin;C:\Users\Administrator\AppData\Local\hermes\git\cmd;C:\Users\Administrator\AppData\Local\hermes\git\bin;C:\Users\Administrator\AppData\Local\hermes\git\usr\bin;C:\Users\Administrator\AppData\Local\Microsoft\WinGet\Links
+--- where.exe ---
+pnpm => E:\node\pnpm | E:\node\pnpm.CMD
+pnpm.cmd => E:\node\pnpm.CMD
+npm => E:\node\npm | E:\node\npm.cmd | C:\Users\Administrator\AppData\Local\hermes\node\npm | C:\Users\Administrator\AppData\Local\hermes\node\npm.cmd
+npm.cmd => E:\node\npm.cmd | C:\Users\Administrator\AppData\Local\hermes\node\npm.cmd
+node => E:\node\node.exe | C:\Users\Administrator\AppData\Local\hermes\node\node.exe
+uvicorn => E:\python3.12.7\Scripts\uvicorn.exe | C:\Users\Administrator\AppData\Local\hermes\hermes-agent\venv\Scripts\uvicorn.exe
+python => E:\python3.12.7\python.exe | C:\Users\Administrator\AppData\Local\hermes\hermes-agent\venv\Scripts\python.exe | C:\Users\Administrator\AppData\Local\Microsoft\WindowsApps\python.exe
+--- candidates ---
+exists E:\node\pnpm.cmd: True
+exists E:\node\pnpm.ps1: True
+exists C:\Users\Administrator\AppData\Roaming\npm\pnpm.cmd: True
+exists C:\Users\Administrator\AppData\Local\pnpm\pnpm.exe: False
+--- try APPDATA pnpm.cmd --version ---
+APPDATA: 10.34.5
+--- try E:\node\pnpm.cmd --version ---
+ENODE: E:\node\node_modules\corepack\dist\lib\corepack.cjs:21535
+ENODE:   if (key == null || signature == null) throw new Error(`Cannot find matching keyid: ${JSON.stringify({ signatures, keys })}`);
+ENODE:                                               ^
+ENODE: System.Management.Automation.RemoteException
+ENODE: Error: Cannot find matching keyid: {"signatures":[{"sig":"MEUCIQDvlv4hKsqoxH0m8zgeMHSIepLIjEijRCIj5yyoSEHPTwIgR64wMvL+YGHCMLFTD5duXs2pXEYTRnu3S1mZjQSvcT4=","keyid":"SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"},{"sig":"MEUCICqtvPPYYqwAA/ae90h21I+SQ15Qxc1u8dZS14pYnz0eAiEA00RPdznUiUgrN2wHUg/kZzlxS7L7lq3ENHM+Qm6No7w=","keyid":"SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"}],"keys":[{"expires":null,"keyid":"SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA","keytype":"ecdsa-sha2-nistp256","scheme":"ecdsa-sha2-nistp256","key":"MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE1Olb3zMAFFxXKHiIkQO5cJ3Yhl5i6UPp+IhuteBJbuHcA5UogKo0EWtlWwW6KSaKoTNEYL7JlCQiVnkhBktUgg=="}]}
+ENODE:     at verifySignature (E:\node\node_modules\corepack\dist\lib\corepack.cjs:21535:47)
+ENODE:     at fetchLatestStableVersion (E:\node\node_modules\corepack\dist\lib\corepack.cjs:21553:5)
+ENODE:     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+ENODE:     at async fetchLatestStableVersion2 (E:\node\node_modules\corepack\dist\lib\corepack.cjs:21672:14)
+ENODE:     at async Engine.getDefaultVersion (E:\node\node_modules\corepack\dist\lib\corepack.cjs:22292:23)
+ENODE:     at async Engine.executePackageManagerRequest (E:\node\node_modules\corepack\dist\lib\corepack.cjs:22390:47)
+ENODE:     at async Object.runMain (E:\node\node_modules\corepack\dist\lib\corepack.cjs:23096:5)
+ENODE: System.Management.Automation.RemoteException
+ENODE: Node.js v20.18.0
+--- try npm.cmd --version ---
+npm: 10.8.2
+--- uvicorn ---
+uvicorn: 0.52.1
+--- frontend node_modules ---
+frontend/node_modules exists: True
+frontend/.next exists: True
+=== END ===
+===== [2026/08/09 周日  0:27:08.78] install start =====
+Obtaining file:///D:/add_project/harness-index/backend
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Requirement already satisfied: fastapi>=0.115.0 in e:\python3.12.7\lib\site-packages (from deerflow-backend==0.3.0) (0.141.1)
+Requirement already satisfied: uvicorn>=0.32.0 in e:\python3.12.7\lib\site-packages (from uvicorn[standard]>=0.32.0->deerflow-backend==0.3.0) (0.52.1)
+Requirement already satisfied: langgraph>=0.2.60 in e:\python3.12.7\lib\site-packages (from deerflow-backend==0.3.0) (1.2.10)
+Requirement already satisfied: langchain>=0.3.14 in e:\python3.12.7\lib\site-packages (from deerflow-backend==0.3.0) (1.3.14)
+Requirement already satisfied: langchain-openai>=0.3.0 in e:\python3.12.7\lib\site-packages (from deerflow-backend==0.3.0) (1.4.2)
+Requirement already satisfied: langchain-core>=0.3.29 in e:\python3.12.7\lib\site-packages (from deerflow-backend==0.3.0) (1.5.3)
+Requirement already satisfied: pydantic>=2.10.0 in e:\python3.12.7\lib\site-packages (from deerflow-backend==0.3.0) (2.13.4)
+Requirement already satisfied: pyyaml>=6.0.2 in e:\python3.12.7\lib\site-packages (from deerflow-backend==0.3.0) (6.0.3)
+Requirement already satisfied: python-dotenv>=1.0.1 in e:\python3.12.7\lib\site-packages (from deerflow-backend==0.3.0) (1.2.2)
+Requirement already satisfied: httpx>=0.28.0 in e:\python3.12.7\lib\site-packages (from deerflow-backend==0.3.0) (0.28.1)
+Requirement already satisfied: sse-starlette>=2.2.0 in e:\python3.12.7\lib\site-packages (from deerflow-backend==0.3.0) (3.4.8)
+Requirement already satisfied: mcp>=1.0.0 in e:\python3.12.7\lib\site-packages (from deerflow-backend==0.3.0) (2.0.0)
+Requirement already satisfied: starlette>=0.46.0 in e:\python3.12.7\lib\site-packages (from fastapi>=0.115.0->deerflow-backend==0.3.0) (1.5.0)
+Requirement already satisfied: typing-extensions>=4.8.0 in e:\python3.12.7\lib\site-packages (from fastapi>=0.115.0->deerflow-backend==0.3.0) (4.16.0)
+Requirement already satisfied: typing-inspection>=0.4.2 in e:\python3.12.7\lib\site-packages (from fastapi>=0.115.0->deerflow-backend==0.3.0) (0.4.2)
+Requirement already satisfied: annotated-doc>=0.0.2 in e:\python3.12.7\lib\site-packages (from fastapi>=0.115.0->deerflow-backend==0.3.0) (0.0.5)
+Requirement already satisfied: anyio in e:\python3.12.7\lib\site-packages (from httpx>=0.28.0->deerflow-backend==0.3.0) (4.14.2)
+Requirement already satisfied: certifi in e:\python3.12.7\lib\site-packages (from httpx>=0.28.0->deerflow-backend==0.3.0) (2026.7.22)
+Requirement already satisfied: httpcore==1.* in e:\python3.12.7\lib\site-packages (from httpx>=0.28.0->deerflow-backend==0.3.0) (1.0.9)
+Requirement already satisfied: idna in e:\python3.12.7\lib\site-packages (from httpx>=0.28.0->deerflow-backend==0.3.0) (3.18)
+Requirement already satisfied: h11>=0.16 in e:\python3.12.7\lib\site-packages (from httpcore==1.*->httpx>=0.28.0->deerflow-backend==0.3.0) (0.16.0)
+Requirement already satisfied: jsonpatch<2.0.0,>=1.33.0 in e:\python3.12.7\lib\site-packages (from langchain-core>=0.3.29->deerflow-backend==0.3.0) (1.33)
+Requirement already satisfied: langchain-protocol>=0.0.17 in e:\python3.12.7\lib\site-packages (from langchain-core>=0.3.29->deerflow-backend==0.3.0) (0.0.18)
+Requirement already satisfied: langsmith<1.0.0,>=0.3.45 in e:\python3.12.7\lib\site-packages (from langchain-core>=0.3.29->deerflow-backend==0.3.0) (0.10.17)
+Requirement already satisfied: packaging>=23.2.0 in e:\python3.12.7\lib\site-packages (from langchain-core>=0.3.29->deerflow-backend==0.3.0) (26.3)
+Requirement already satisfied: tenacity!=8.4.0,<10.0.0,>=8.1.0 in e:\python3.12.7\lib\site-packages (from langchain-core>=0.3.29->deerflow-backend==0.3.0) (9.1.4)
+Requirement already satisfied: uuid-utils<1.0,>=0.12.0 in e:\python3.12.7\lib\site-packages (from langchain-core>=0.3.29->deerflow-backend==0.3.0) (0.17.0)
+Requirement already satisfied: openai<3.0.0,>=2.45.0 in e:\python3.12.7\lib\site-packages (from langchain-openai>=0.3.0->deerflow-backend==0.3.0) (2.53.0)
+Requirement already satisfied: tiktoken<1.0.0,>=0.7.0 in e:\python3.12.7\lib\site-packages (from langchain-openai>=0.3.0->deerflow-backend==0.3.0) (0.13.0)
+Requirement already satisfied: langgraph-checkpoint<5.0.0,>=4.1.0 in e:\python3.12.7\lib\site-packages (from langgraph>=0.2.60->deerflow-backend==0.3.0) (4.2.0)
+Requirement already satisfied: langgraph-prebuilt<1.2.0,>=1.1.0 in e:\python3.12.7\lib\site-packages (from langgraph>=0.2.60->deerflow-backend==0.3.0) (1.1.0)
+Requirement already satisfied: langgraph-sdk<0.5.0,>=0.4.2 in e:\python3.12.7\lib\site-packages (from langgraph>=0.2.60->deerflow-backend==0.3.0) (0.4.2)
+Requirement already satisfied: xxhash>=3.5.0 in e:\python3.12.7\lib\site-packages (from langgraph>=0.2.60->deerflow-backend==0.3.0) (3.8.1)
+Requirement already satisfied: httpx2>=2.5.0 in e:\python3.12.7\lib\site-packages (from mcp>=1.0.0->deerflow-backend==0.3.0) (2.9.1)
+Requirement already satisfied: jsonschema>=4.20.0 in e:\python3.12.7\lib\site-packages (from mcp>=1.0.0->deerflow-backend==0.3.0) (4.26.0)
+Requirement already satisfied: mcp-types==2.0.0 in e:\python3.12.7\lib\site-packages (from mcp>=1.0.0->deerflow-backend==0.3.0) (2.0.0)
+Requirement already satisfied: opentelemetry-api>=1.28.0 in e:\python3.12.7\lib\site-packages (from mcp>=1.0.0->deerflow-backend==0.3.0) (1.44.0)
+Requirement already satisfied: pyjwt>=2.10.1 in e:\python3.12.7\lib\site-packages (from pyjwt[crypto]>=2.10.1->mcp>=1.0.0->deerflow-backend==0.3.0) (2.13.0)
+Requirement already satisfied: python-multipart>=0.0.9 in e:\python3.12.7\lib\site-packages (from mcp>=1.0.0->deerflow-backend==0.3.0) (0.0.32)
+Requirement already satisfied: pywin32>=311 in e:\python3.12.7\lib\site-packages (from mcp>=1.0.0->deerflow-backend==0.3.0) (312)
+Requirement already satisfied: annotated-types>=0.6.0 in e:\python3.12.7\lib\site-packages (from pydantic>=2.10.0->deerflow-backend==0.3.0) (0.8.0)
+Requirement already satisfied: pydantic-core==2.46.4 in e:\python3.12.7\lib\site-packages (from pydantic>=2.10.0->deerflow-backend==0.3.0) (2.46.4)
+Requirement already satisfied: click>=7.0 in e:\python3.12.7\lib\site-packages (from uvicorn>=0.32.0->uvicorn[standard]>=0.32.0->deerflow-backend==0.3.0) (8.4.2)
+Requirement already satisfied: httptools>=0.8.0 in e:\python3.12.7\lib\site-packages (from uvicorn[standard]>=0.32.0->deerflow-backend==0.3.0) (0.8.0)
+Requirement already satisfied: watchfiles>=0.20 in e:\python3.12.7\lib\site-packages (from uvicorn[standard]>=0.32.0->deerflow-backend==0.3.0) (1.2.0)
+Requirement already satisfied: websockets>=13.0 in e:\python3.12.7\lib\site-packages (from uvicorn[standard]>=0.32.0->deerflow-backend==0.3.0) (15.0.1)
+Requirement already satisfied: colorama in e:\python3.12.7\lib\site-packages (from click>=7.0->uvicorn>=0.32.0->uvicorn[standard]>=0.32.0->deerflow-backend==0.3.0) (0.4.6)
+Requirement already satisfied: httpcore2==2.9.1 in e:\python3.12.7\lib\site-packages (from httpx2>=2.5.0->mcp>=1.0.0->deerflow-backend==0.3.0) (2.9.1)
+Requirement already satisfied: truststore>=0.10 in e:\python3.12.7\lib\site-packages (from httpx2>=2.5.0->mcp>=1.0.0->deerflow-backend==0.3.0) (0.10.4)
+Requirement already satisfied: jsonpointer>=1.9 in e:\python3.12.7\lib\site-packages (from jsonpatch<2.0.0,>=1.33.0->langchain-core>=0.3.29->deerflow-backend==0.3.0) (3.1.1)
+Requirement already satisfied: attrs>=22.2.0 in e:\python3.12.7\lib\site-packages (from jsonschema>=4.20.0->mcp>=1.0.0->deerflow-backend==0.3.0) (26.1.0)
+Requirement already satisfied: jsonschema-specifications>=2023.03.6 in e:\python3.12.7\lib\site-packages (from jsonschema>=4.20.0->mcp>=1.0.0->deerflow-backend==0.3.0) (2025.9.1)
+Requirement already satisfied: referencing>=0.28.4 in e:\python3.12.7\lib\site-packages (from jsonschema>=4.20.0->mcp>=1.0.0->deerflow-backend==0.3.0) (0.37.0)
+Requirement already satisfied: rpds-py>=0.25.0 in e:\python3.12.7\lib\site-packages (from jsonschema>=4.20.0->mcp>=1.0.0->deerflow-backend==0.3.0) (2026.6.3)
+Requirement already satisfied: ormsgpack>=1.12.0 in e:\python3.12.7\lib\site-packages (from langgraph-checkpoint<5.0.0,>=4.1.0->langgraph>=0.2.60->deerflow-backend==0.3.0) (1.12.2)
+Requirement already satisfied: orjson>=3.11.5 in e:\python3.12.7\lib\site-packages (from langgraph-sdk<0.5.0,>=0.4.2->langgraph>=0.2.60->deerflow-backend==0.3.0) (3.11.9)
+Requirement already satisfied: distro>=1.7.0 in e:\python3.12.7\lib\site-packages (from langsmith<1.0.0,>=0.3.45->langchain-core>=0.3.29->deerflow-backend==0.3.0) (1.9.0)
+Requirement already satisfied: requests-toolbelt>=1.0.0 in e:\python3.12.7\lib\site-packages (from langsmith<1.0.0,>=0.3.45->langchain-core>=0.3.29->deerflow-backend==0.3.0) (1.0.0)
+Requirement already satisfied: requests>=2.0.0 in e:\python3.12.7\lib\site-packages (from langsmith<1.0.0,>=0.3.45->langchain-core>=0.3.29->deerflow-backend==0.3.0) (2.34.2)
+Requirement already satisfied: sniffio>=1.1 in e:\python3.12.7\lib\site-packages (from langsmith<1.0.0,>=0.3.45->langchain-core>=0.3.29->deerflow-backend==0.3.0) (1.3.1)
+Requirement already satisfied: zstandard>=0.23.0 in e:\python3.12.7\lib\site-packages (from langsmith<1.0.0,>=0.3.45->langchain-core>=0.3.29->deerflow-backend==0.3.0) (0.25.0)
+Requirement already satisfied: jiter<1,>=0.10.0 in e:\python3.12.7\lib\site-packages (from openai<3.0.0,>=2.45.0->langchain-openai>=0.3.0->deerflow-backend==0.3.0) (0.16.0)
+Requirement already satisfied: tqdm>4 in e:\python3.12.7\lib\site-packages (from openai<3.0.0,>=2.45.0->langchain-openai>=0.3.0->deerflow-backend==0.3.0) (4.70.0)
+Requirement already satisfied: cryptography>=3.4.0 in e:\python3.12.7\lib\site-packages (from pyjwt[crypto]>=2.10.1->mcp>=1.0.0->deerflow-backend==0.3.0) (50.0.0)
+Requirement already satisfied: regex in e:\python3.12.7\lib\site-packages (from tiktoken<1.0.0,>=0.7.0->langchain-openai>=0.3.0->deerflow-backend==0.3.0) (2026.7.19)
+Requirement already satisfied: cffi>=2.0.0 in e:\python3.12.7\lib\site-packages (from cryptography>=3.4.0->pyjwt[crypto]>=2.10.1->mcp>=1.0.0->deerflow-backend==0.3.0) (2.1.1)
+Requirement already satisfied: charset_normalizer<4,>=2 in e:\python3.12.7\lib\site-packages (from requests>=2.0.0->langsmith<1.0.0,>=0.3.45->langchain-core>=0.3.29->deerflow-backend==0.3.0) (3.4.9)
+Requirement already satisfied: urllib3<3,>=1.26 in e:\python3.12.7\lib\site-packages (from requests>=2.0.0->langsmith<1.0.0,>=0.3.45->langchain-core>=0.3.29->deerflow-backend==0.3.0) (2.7.0)
+Requirement already satisfied: pycparser in e:\python3.12.7\lib\site-packages (from cffi>=2.0.0->cryptography>=3.4.0->pyjwt[crypto]>=2.10.1->mcp>=1.0.0->deerflow-backend==0.3.0) (3.0)
+Building wheels for collected packages: deerflow-backend
+  Building editable for deerflow-backend (pyproject.toml): started
+  Building editable for deerflow-backend (pyproject.toml): finished with status 'done'
+  Created wheel for deerflow-backend: filename=deerflow_backend-0.3.0-0.editable-py3-none-any.whl size=3048 sha256=4ab905507dba76d740afdb9dca2b19184ef66f463641d01e1b23507aa1ff960c
+  Stored in directory: C:\Users\Administrator\AppData\Local\Temp\pip-ephem-wheel-cache-du1u9l9d\wheels\b2\1d\97\b0751cb7921b6cfc0fdac274bc67d5fe644b0d3af1d6557754
+Successfully built deerflow-backend
+Installing collected packages: deerflow-backend
+  Attempting uninstall: deerflow-backend
+    Found existing installation: deerflow-backend 0.3.0
+    Can't uninstall 'deerflow-backend'. No files were found to uninstall.
+Successfully installed deerflow-backend-0.3.0
+
+[notice] A new release of pip is available: 24.2 -> 26.2.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+using pnpm=C:\Users\Administrator\AppData\Roaming\npm\pnpm.cmd
+Lockfile is up to date, resolution step is skipped
+Already up to date
+
+Done in 571ms using pnpm v10.34.5
+===== install ok =====
+
+===== manual backend probe =====
+===== [2026/08/09 周日  0:27:25.88] backend start =====
+cwd=D:\add_project\harness-index
+PYTHONPATH=D:\add_project\harness-index\backend
+health=200 {"status":"ok"}
+===== [2026/08/09 周日  0:27:33.05] frontend start =====
+cwd=D:\add_project\harness-index\frontend
+using pnpm=C:\Users\Administrator\AppData\Roaming\npm\pnpm.cmd
+frontend=200
+===== [2026/08/09 周日  0:29:32.06] dev.bat =====
+===== [2026/08/09 周日  0:29:32.22] backend start =====
+cwd=D:\add_project\harness-index
+PYTHONPATH=D:\add_project\harness-index\backend
+===== [2026/08/09 周日  0:29:34.38] frontend start =====
+cwd=D:\add_project\harness-index\frontend
+using pnpm=C:\Users\Administrator\AppData\Roaming\npm\pnpm.cmd

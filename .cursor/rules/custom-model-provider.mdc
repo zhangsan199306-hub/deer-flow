@@ -1,0 +1,15 @@
+---
+description: User provides their own model name, URL, and API key
+alwaysApply: true
+---
+
+# Custom model provider preference
+
+Reality provides the model themselves. Do not assume a fixed OpenAI-only setup.
+
+When configuring models for DeerFlow:
+
+- Prefer putting **model name / URL / API key directly in `config.yaml`** under `models[]` (`model`, `base_url`, `api_key`) so the user can edit freely
+- `.env` is optional; Cursor often treats `.env` as a secret file (agent edits may be blocked). Do not insist the user must use `.env`
+- Do not hardcode a vendor key or force a specific cloud model brand unless the user asks
+- Never overwrite the user's real key/url/name with placeholders
